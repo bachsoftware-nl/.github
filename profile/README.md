@@ -15,63 +15,63 @@
   <a href="https://bachsoftware.nl">bachsoftware.nl</a> · <a href="mailto:hello@bachsoftware.nl">hello@bachsoftware.nl</a> · <a href="#nederlands">Nederlands ↓</a>
 </p>
 
-Bach Software builds custom software for small and medium-sized businesses. Built step by step, easy to follow and easy to extend.
-
-### Understand first, then build
-
-We start small and make sure you have something that works early on. Then we keep building, together and in small steps.
-
-- **Theme: what needs to improve?** We sit down with you and find out where the real bottleneck is. Only when that is clear do we start building.
-- **Structure: a solid foundation.** We split the software into separate parts. When something needs to change later, you change that one part and the rest keeps working.
-- **Performance: build and deliver.** You get a first version to work with early on. After delivery we stay available for maintenance and new features.
-
-### What we make
-
-From a handy tool for your team to the system your whole business runs on.
-
-- **Web applications.** Customer portals, platforms and dashboards you can keep extending for years.
-- **Internal tools.** Software for everyday work, such as planning, administration and approvals.
-- **Integrations.** We connect the systems you already use. No more copying data from one package to another.
-- **AI applications.** Using AI where it really saves time, for example when processing documents or email.
+Custom software for small and mid-sized businesses stuck with spreadsheets, disconnected tools or doing the same work twice. We start small, with whatever helps you most, and add more when you need it.
 
 ### Why Bach?
 
-> A Bach fugue is built from a few simple melodies. Each sounds good on its own, but the best part happens when they come together. *Small parts that fit together precisely.*
+> A Bach fugue starts with a single short melody. Other voices join in, each following its own line, yet they fit together precisely. *Our software works the same way: separate parts that each do their own job and work together as one.*
 
-### Got an idea or a question?
+### Understand first, then build
 
-Let’s talk: [hello@bachsoftware.nl](mailto:hello@bachsoftware.nl)
+No months-long project before you see anything. We work in short steps, and you always talk directly to the people building your software.
+
+- **Theme: where are things getting stuck?** First we look at how the work gets done today. Where is data entered twice, who is waiting on whom, where do things go wrong? That’s where we start, with software that fits the way your business already works.
+- **Voices: every part has its own job.** Scheduling, invoicing and customer data each get their own part. When something changes in your business, we adjust just that piece. Everything else keeps running.
+- **Performance: build, use, refine.** Within a few weeks you’re working with a first version. What we learn in practice goes into the next step. After launch we’re still around for maintenance and new features.
+
+### What we build
+
+It usually starts with one thing that needs fixing. For example:
+
+- **Web applications.** A portal where customers track their own orders, or a dashboard with the numbers you now pull together from three different systems.
+- **Internal tools.** The schedule in a spreadsheet only one colleague understands. Or time tracking, approvals and inventory.
+- **Integrations.** Your accounting software, online store and CRM don’t talk to each other? We make sure data ends up where it belongs automatically, so nobody has to retype anything.
+- **AI tools.** Reading invoices, sorting email, summarising documents. We use AI where it takes manual work off your plate, and leave it out where it doesn’t add anything.
+
+### Something not working the way it should?
+
+Tell us about it: [hello@bachsoftware.nl](mailto:hello@bachsoftware.nl). We reply within one working day.
 
 ---
 
 ## Nederlands
 
-Bach Software maakt maatwerksoftware voor het mkb. Stap voor stap opgebouwd, overzichtelijk en makkelijk uit te breiden.
-
-### Eerst begrijpen, dan bouwen
-
-We beginnen klein en zorgen dat je snel iets werkends hebt. Daarna bouwen we verder, in overleg en in kleine stappen.
-
-- **Thema: wat moet er beter?** We gaan met je om tafel en zoeken uit waar het echt knelt. Pas als dat helder is, beginnen we met bouwen.
-- **Structuur: een stevige basis.** We delen de software op in losse onderdelen. Moet er later iets anders, dan pas je dat ene deel aan en blijft de rest gewoon werken.
-- **Uitvoering: bouwen en opleveren.** Je krijgt al vroeg een eerste versie om mee te werken. Na de oplevering blijven we beschikbaar voor onderhoud en uitbreidingen.
-
-### Wat we maken
-
-Van een handige tool voor je team tot het systeem waar je hele bedrijf op draait.
-
-- **Webapplicaties.** Klantportalen, platforms en dashboards die je jarenlang kunt blijven uitbreiden.
-- **Interne tools.** Software voor het dagelijkse werk, zoals planning, administratie en goedkeuringen.
-- **Koppelingen.** We verbinden de systemen die je al gebruikt. Nooit meer gegevens overtypen van het ene pakket naar het andere.
-- **AI-toepassingen.** AI inzetten waar het echt tijd scheelt, bijvoorbeeld bij het verwerken van documenten of e-mail.
+Software voor mkb-bedrijven die vastlopen op Excel-lijsten, losse pakketten of werk dat dubbel gebeurt. We beginnen klein, met wat je het meeste oplevert. Uitbreiden kan later altijd nog.
 
 ### Waarom Bach?
 
-> Een fuga van Bach bestaat uit een paar eenvoudige melodieën. Ze klinken op zichzelf al goed, maar het mooiste ontstaat wanneer ze samenkomen. *Kleine onderdelen die precies in elkaar passen.*
+> Een fuga van Bach begint met één korte melodie. Daarna komen er stemmen bij. Elke stem volgt een eigen lijn, en toch sluiten ze precies op elkaar aan. *Onze software werkt op dezelfde manier: losse onderdelen die elk hun eigen werk doen en samen één geheel vormen.*
 
-### Een idee of een vraag?
+### Eerst begrijpen, dan bouwen
 
-Laten we kennismaken: [hello@bachsoftware.nl](mailto:hello@bachsoftware.nl)
+Geen traject van maanden voordat je iets ziet. We werken in korte stappen, en je hebt steeds direct contact met de mensen die de software bouwen.
+
+- **Thema: waar loopt het vast?** We kijken eerst hoe het werk nu gaat. Waar wordt iets dubbel ingevoerd, waar wacht iemand op een ander, waar gaat het mis? Daar beginnen we, met software die past bij hoe je bedrijf al werkt.
+- **Stemmen: elk onderdeel zijn eigen taak.** Planning, facturatie en klantgegevens krijgen elk een eigen onderdeel. Verandert er later iets in je bedrijf, dan passen we alleen dat stuk aan. De rest blijft gewoon werken.
+- **Uitvoering: bouwen, gebruiken, bijstellen.** Na een paar weken werk je met een eerste versie. Wat in de praktijk beter kan, nemen we mee in de volgende stap. Ook na de oplevering blijven we beschikbaar voor onderhoud en uitbreidingen.
+
+### Wat we maken
+
+Meestal begint het met één ding dat beter moet. Bijvoorbeeld:
+
+- **Webapplicaties.** Een portaal waar klanten zelf hun bestelling volgen, of een dashboard met de cijfers die je nu uit drie systemen bij elkaar zoekt.
+- **Interne tools.** De planning in een Excel-bestand dat maar één collega begrijpt. Of urenregistratie, goedkeuringen en voorraadbeheer.
+- **Koppelingen.** Je boekhouding, webshop en CRM werken niet samen? Wij zorgen dat gegevens vanzelf op de goede plek komen, zodat niemand meer hoeft over te typen.
+- **AI-toepassingen.** Facturen uitlezen, e-mails sorteren, documenten samenvatten. We gebruiken AI waar het handwerk overneemt, en laten het weg waar het niets toevoegt.
+
+### Loop je ergens tegenaan?
+
+Mail ons wat er beter moet: [hello@bachsoftware.nl](mailto:hello@bachsoftware.nl). Je krijgt binnen een werkdag antwoord.
 
 ---
 
